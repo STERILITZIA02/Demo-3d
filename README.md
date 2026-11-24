@@ -31,6 +31,6 @@ For a new garden comparison, start with the courtyard in [pitch_models.py](proto
 | Kitchen island clearance | [Room](prototypes/pitch-778/K1-measured.png) · [Wide island](prototypes/pitch-778/K2-wide-open.png) · [Narrow island](prototypes/pitch-778/K3-narrow-open.png) | `python prototypes/scenes/render_pitch.py --samples 60 --only K1-measured K2-wide-open K3-narrow-open` |
 | Early garden and kitchen layouts | [Six views](prototypes/views/) | `python prototypes/scenes/render.py` |
 
-[Garden planner](https://github.com/CS778-LY-2026-Consulting-Challenge/landscape-studio) · [Contributing](https://github.com/CS778-LY-2026-Consulting-Challenge/landscape-studio/blob/main/CONTRIBUTING.md) · [License](LICENSE)
+[Garden planner](https://github.com/CS778-LY-2026-Consulting-Challenge/LuxLuane-landscape-studio) · [Contributing](https://github.com/CS778-LY-2026-Consulting-Challenge/LuxLuane-landscape-studio/blob/main/CONTRIBUTING.md) · [License](LICENSE)
 
-[Sprint plan](https://github.com/CS778-LY-2026-Consulting-Challenge/landscape-studio/wiki/Sprint-Plan#sprint-schedule) · [Daily stand-ups](https://github.com/CS778-LY-2026-Consulting-Challenge/landscape-studio/wiki/Daily-Stand-ups) · [Sprint meetings](https://github.com/CS778-LY-2026-Consulting-Challenge/landscape-studio/wiki/Meeting-Log#sprint-meetings)
+[Sprint plan](https://github.com/CS778-LY-2026-Consulting-Challenge/LuxLuane-landscape-studio/wiki/Sprint-Plan#sprint-schedule) · [Daily stand-ups](https://github.com/CS778-LY-2026-Consulting-Challenge/LuxLuane-landscape-studio/wiki/Daily-Stand-ups) · [Sprint meetings](https://github.com/CS778-LY-2026-Consulting-Challenge/LuxLuane-landscape-studio/wiki/Meeting-Log#sprint-meetings)
